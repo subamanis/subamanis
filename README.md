@@ -1,8 +1,6 @@
-### Hi there 👋
+### Hi there
 
-My name is Petros Papatheodorou and I am passionate about programming interesting things.
-
-🔭 I’m currently working as a Software Developer for [Spectre](https://spectre.gr/), and honing my skills through personal projects.
+My name is Petros Papatheodorou, I am a Software Developer and I am passionate about programming interesting things.
 
 Check out my website: https://petros-papatheodorou.dev/
 
